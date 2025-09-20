@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+    <!-- I can confirm that all work in my own and there is no form of pilagarism. All images were sourced from online.
+    All images have the hyperlink next to them, if any were missed 90% of my images were sourced from https://www.pngwing.com/-->
+    <head>
+        <meta charset="utf-8">
+        <link href="stylesheet.css" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/ninja-naruto" rel="stylesheet">
+        <title>Home Page</title>
+    </head>
+    <body>
+        <header>
+            <div class="heading_container">
+                <h1>Naruto Character Game</h1>
+            </div>
+        </header>
+    <main>
+        <aside>
+            <nav>
+                <button id="showHide">MENU</button>
+                <div id="expandNav">
+                    <a href="https://naruto-official.com/en">Offical Website</a>
+                    <a href="https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden">Crunchyroll. WATCH HERE!</a>
+                </div>
+            </nav>
+            <div class="image_side">
+                <img id="imageChange" src="images/naruto_normal.png" alt="imageChange" title="" height="550"> <!--https://www.pngegg.com/en/png-fyuhg--> 
+    
+            </div>
+            <div class="range_bar">
+                <p>Let me know what you think?</p>
+                <p>Rate website:</p>
+                <label>1</label>
+                <input type="range" id="like" min="1" max="10">
+                <label>10</label>
+                <span id="opinion"></span>
+            </div>
+        </aside>
+        <div class="container">
+            <section>
+                <div class="welcome_container">
+                    <h2>Welcome the Naruto Character game!</h2>
+                    <div class="favourite_title">
+                        <h3>Let us know down below who your favourite naruto character is</h3>
+                    </div>  
+                    <div class="favourite_char" id="background">  
+                        <div class="who_favourite">
+                            <label>Enter your favourite shinobi below!!</label>
+                            <input id="charInput" type="text" placeholder="favourite shinobi" size="30">
+                        </div>
+                        <div class="btn">
+                            <button  id="backgroundChange">CLICK ME!</button>
+                        </div>
+                        <div class="is_favourite">
+                            <p>Your favourite character is: <span id="favourite"> </span> </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="game_container">
+                    <h2>Play The Game!!</h2>
+                    <p>Get a brief description about a random tail beast by clicking on the image below</p>
+
+                    <div class="game_image">
+                        <button id="generator"><img src="images/akatsuki_cloud.png" alt="" title="" width="120" height="120"></button> <!---add image-->
+                    </div>
+                    <div class="game">
+                        <div class="description">
+                            <h3>Name: <span id="name"></span></h3>
+                            <p>Number of tails: <span id="tail"></span></p>
+                            <p>Jinchūriki: <span id="jin"></span> </p>
+                        </div>
+                        <div class="game_image">
+                            <img id="image" src="images/tailed_beasts.png" alt="image" title="" width="200" height="200"> <!--https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/e026cf27129687.563602ed6fc51.png-->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        </main>
+        <footer>
+            <p>Copyright 2023 Killian Condon Smithson &copy;</p>
+        </footer>
+        <script
+            src="script.js">
+        </script>
+    </body>
+</html>

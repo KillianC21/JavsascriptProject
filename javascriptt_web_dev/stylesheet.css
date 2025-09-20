@@ -1,0 +1,258 @@
+@import url('https://fonts.cdnfonts.com/css/ninja-naruto');
+
+* {
+    margin:0;
+    box-sizing: border-box; 
+    font-family: Arial, Helvetica, sans-serif;  
+}
+
+body {
+    margin:auto;
+    width: 95%;
+    display:flex;
+    flex-direction: column;
+    background-image: url("images/hiddenLeafPat.png");
+    background-repeat: repeat;
+}
+
+h1, h2, h3 {
+    font-family: 'Ninja Naruto', sans-serif;
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    background-color:  #E7D65A ;
+    height:100px;   
+}
+
+.heading_container {
+    display: flex;
+    align-items: center;
+}
+
+.heading_container h1{
+    
+    color: #E99D0E;
+    font-size: 4em;
+    text-decoration: underline;
+    text-shadow: 5px 2px #000;
+}
+
+main {
+    display: flex;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    background-color:#BEE6FE;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+nav {
+    width: 80%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+nav button {
+    background-color: #f072ac;
+    border: none;
+    height:50px;
+    font-family: 'Ninja Naruto', sans-serif;
+    font-size: 2em;
+}
+
+ 
+#expandNav a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    height:auto;
+    padding: 15px;
+    color: #fff;
+    background-color: #000;
+
+}
+
+/* setting #expanNav to overflow: hidden it will be hidden so it doesnt clip into the container.
+Setting the max-width to 0 when its hidden the 100% max width can be shown when it becomes visible*/
+
+#expandNav { 
+    overflow: hidden;
+    max-width: 0;
+    transition: max-width 0.8s ease-out;
+
+    /* visibility: hidden; */ /*<---- this can be used instead for a simple dropdown */
+}
+
+#expandNav.visible {
+    max-width: 100%;
+
+    /* visibility: visible; */ /* <--- In combination with this for a simple dropdown */
+}
+
+.image_side { 
+    margin: 0 0 100px 100px;
+    z-index: 1; 
+    /* Using z-index of 1 will allow the image to stand out from behind the other containers it is overlapping. 
+    The image clipping over wasn't a mistake, it was creative decision. */
+}
+
+
+.range_bar {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #E99D0E;
+    padding: 20px;
+    width:100%;
+}
+
+#opinion {
+    display:block;
+}
+
+
+
+.container {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width:70%;
+
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    
+    margin-left: 10px;
+}
+
+.welcome_container {
+    background-color:  #4EABEF;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.welcome_container h2 {
+    padding: 20px;
+    text-align: center;
+}
+
+.favourite_char {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(253, 252, 251);
+    background-image: url("images/naruto_ship.png");
+    background-repeat: round;
+    transition: background-image 0.5s;
+    margin: 20px;
+    padding-top:10px;
+    
+}
+
+.favourite_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    
+}
+
+
+.who_favourite {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:10px;
+    background-color: #f072ac;
+    width:40%;
+    border-radius: 10px;
+    
+}
+
+.who_favourite input {
+    max-width: 300px;
+    margin-top:5px;
+
+}
+.btn {
+    margin: 20px;
+    text-align: center;
+    display:block;
+
+}
+
+.btn button {
+    border: 2px solid yellow;
+    padding: 10px 30px 10px 30px;
+    background-color: #f072ac;
+    color: #fff;
+}
+
+.btn button:hover {
+    color:#f072ac;
+    background-color: white;
+}
+
+.is_favourite {
+    background-color: rgb(255, 127, 229);
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    width:40%;
+    border-radius: 10px;
+}
+
+.game_container {
+    margin-bottom: 20px;
+    background-color:#4EABEF;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.game_image {
+    display: flex;
+    justify-content: center;
+}
+
+.game_image button {
+    width:200px;
+}
+
+.game {
+    background-color:#E99D0E;
+    margin: 20px;
+    display:flex;
+    justify-content: space-around;
+    
+}
+
+.description {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;   
+    text-align: right;
+}
+
+.description h3, p {
+    padding: 20px;
+}
+
+
+
+footer {
+    background-color: #E7D65A
+}
